@@ -690,6 +690,27 @@ body {
 .ic-changeover { background: #F0FDFA; color: #0D9488; }
 .btn-changeover { background: linear-gradient(135deg, #0D9488 0%, #0F766E 100%); }
 
+/* Card 16: LV Manufacturing & Processing — Indigo / Royal Navy */
+.theme-manufacturing .card-glow-bg { background: radial-gradient(circle at 85% 25%, rgba(224, 231, 255, 0.9) 0%, rgba(238, 242, 255, 0.45) 45%, transparent 75%); }
+.theme-manufacturing:hover { border-color: rgba(49, 46, 129, 0.3); }
+.cat-manufacturing { background: #EEF2FF; color: #3730A3; }
+.ic-manufacturing { background: #EEF2FF; color: #3730A3; }
+.btn-manufacturing { background: linear-gradient(135deg, #3730A3 0%, #1E1B4B 100%); }
+
+/* Card 17: Rack Cleaning Record — Aqua / Deep Cyan */
+.theme-rack .card-glow-bg { background: radial-gradient(circle at 85% 25%, rgba(207, 250, 254, 0.9) 0%, rgba(236, 254, 255, 0.45) 45%, transparent 75%); }
+.theme-rack:hover { border-color: rgba(14, 116, 144, 0.3); }
+.cat-rack { background: #ECFEFF; color: #0E7490; }
+.ic-rack { background: #ECFEFF; color: #0E7490; }
+.btn-rack { background: linear-gradient(135deg, #0E7490 0%, #155E75 100%); }
+
+/* Card 18: Allergen & Cross-Contamination Register — Rich Burgundy */
+.theme-allergen .card-glow-bg { background: radial-gradient(circle at 85% 25%, rgba(254, 205, 211, 0.9) 0%, rgba(255, 228, 230, 0.45) 45%, transparent 75%); }
+.theme-allergen:hover { border-color: rgba(159, 18, 57, 0.3); }
+.cat-allergen { background: #FFE4E6; color: #9F1239; }
+.ic-allergen { background: #FFE4E6; color: #9F1239; }
+.btn-allergen { background: linear-gradient(135deg, #9F1239 0%, #700B2B 100%); }
+
 /* Card Illustration (Transparent 3D Asset positioned on the right) */
 .card-illustration-wrap {
   position: absolute;
