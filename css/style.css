@@ -711,6 +711,13 @@ body {
 .ic-allergen { background: #FFE4E6; color: #9F1239; }
 .btn-allergen { background: linear-gradient(135deg, #9F1239 0%, #700B2B 100%); }
 
+/* Card 19: Certificate of Analysis (COA) — Sapphire Blue */
+.theme-coa .card-glow-bg { background: radial-gradient(circle at 85% 25%, rgba(186, 230, 253, 0.9) 0%, rgba(224, 242, 254, 0.45) 45%, transparent 75%); }
+.theme-coa:hover { border-color: rgba(3, 105, 161, 0.3); }
+.cat-coa { background: #E0F2FE; color: #0369A1; }
+.ic-coa { background: #E0F2FE; color: #0369A1; }
+.btn-coa { background: linear-gradient(135deg, #0369A1 0%, #075985 100%); }
+
 /* Card Illustration (Transparent 3D Asset positioned on the right) */
 .card-illustration-wrap {
   position: absolute;
